@@ -52,5 +52,5 @@ end
 In this project:
  - Tabulation are used,
  - Avoid to jump 2 empty lines,
- - Function and class have their first words letter in upper,
- - Variables have the first word in lower case and all other words with the first letter in upper case.
+ - Function and class have their first letter of words in upper case,
+ - Variables have the first word in lower case and all others words with the first letter in upper case.
