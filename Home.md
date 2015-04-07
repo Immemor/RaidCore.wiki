@@ -36,6 +36,11 @@ About git rebase : http://git-scm.com/docs/git-rebase
 An example is better than a long discour, so:
 
 ```lua
+--[[
+-- Header of my lua file (example). 
+--]]
+
+-- MY is beautiful constant.
 local MY_CONSTANT = "Avatus"
 
 function MyClass:IsEnable(myGreatArray, enable)
