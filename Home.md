@@ -11,7 +11,7 @@ With old tools, when 2 persons who work together need to merge their work. The *
 
 - With **merge** command, you will resolve all conflicts in same time with the HEAD of both branch.
 
- - With **rebase** command, you will resolve conflicts commit after commit, and as your commits are smaller than your branch, Git could probably resolve it itself. In other words, with git rebase, conflict is smaller and easier to resolve.
+- With **rebase** command, you will resolve conflicts commit after commit, and as your commits are smaller than your branch, Git could probably resolve it itself. In other words, with git rebase, conflict is smaller and easier to resolve.
   Another advantage of **rebase** command is to have a linear history, which is useful to find which commit have created the regression by dichotomy.
 
 So with linux, or with a "git Bash" under windows. You can use this commands:
