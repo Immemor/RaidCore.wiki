@@ -13,6 +13,7 @@ With **merge** command, you will resolve all conflicts in same time with the HEA
 With **rebase** command, you will resolve conflicts commit after commit, and as your commits are smaller than your branch, Git could probably resolve it itself. In other words, with git rebase, conflict is smaller and easier to resolve.
 Another advantage of **rebase** command is to have a linear history, which is useful to find which commit have created the regression by dichotomy.
 
+So with linux, or with a "git Bash" under windows. You can use this commands:
 ```zsh
 git stash # only if have some work not committed
 git fetch # Refresh you local database
