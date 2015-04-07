@@ -28,6 +28,7 @@ git rebase YOUR_BRANCH master # Follow git instructions
 # At the end, when the rebase is done.
 git stash pop
 ```
+About git rebase : http://git-scm.com/docs/git-rebase
 
 # Coding style #
 
