@@ -18,7 +18,7 @@ So with linux, or with a "git Bash" under windows. You can use this commands:
 ```zsh
 git stash # only if have some work not committed
 git fetch # Refresh you local database
-git rebase master origin/master # Resynchronize your local tag
+git rebase origin/master master # Resynchronize your local tag
 git rebase master YOUR_BRANCH # Follow git instructions
 
 # when you have a conflit:
