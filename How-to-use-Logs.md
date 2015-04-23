@@ -25,7 +25,7 @@ Between each click, you have to Paste your clipboard in somewhere (a text file).
 
 When you have totally copied to the clipboard, the Copy button will disappear.
 
-As this moment, in your text file, you have retrieve log under the JSON format.
+As this moment, in your text file, you have retrieved log under the JSON format.
 
 ##3. Convert the clipboard to google sheet document
 
