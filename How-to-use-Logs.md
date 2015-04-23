@@ -4,7 +4,7 @@ This page explain how to retrieve log from the WildStar game, and how to analyze
 
 Example: https://docs.google.com/spreadsheets/d/17MY1aoLPQ9HPUc0m_gio57MVgXDdDYUjQZTC0ku4KRg/edit#gid=0
 
-![LogUnderGoogleSheet](http://img11.hostingpics.net/pics/317344LogUnderGoogleSheet.png)
+[![LogUnderGoogleSheet](http://img11.hostingpics.net/pics/317344LogUnderGoogleSheet.png)](http://hpics.li/b1f17e8)
 
 ##1. Explanation about the Log mechanism
 
