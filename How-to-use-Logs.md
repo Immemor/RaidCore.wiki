@@ -4,6 +4,8 @@ This page explain how to retrieve log from the WildStar game, and how to analyze
 
 Example: https://docs.google.com/spreadsheets/d/17MY1aoLPQ9HPUc0m_gio57MVgXDdDYUjQZTC0ku4KRg/edit#gid=0
 
+![LogUnderGoogleSheet](http://img11.hostingpics.net/pics/317344LogUnderGoogleSheet.png)
+
 ##1. Explanation about the Log mechanism
 
 When RaidCore is activated, every events from carbine will be recorded in an array. In others words, each event is saved and processed after. The time (or cpu load) requested to add an entry in an array is low, so the player will not be disturb during the encounter.
