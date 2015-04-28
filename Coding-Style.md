@@ -44,7 +44,7 @@ Few remarks from this example:
  - Line length shouldn't be bigger than 100 char,
  - Avoid to jump 2 empty lines,
  - To match with Carbine Style, CapitalizedWords will be used as naming style.
- - Variables are prefix with **'s'**, **'b'**, **'n'**, or **'t'** for the type indication **'string'**, **'boolean'**, **'numeric'**, or **'table'**.
+ - Variables are prefix with **'s'**, **'b'**, **'n'**, **'f'**, or **'t'** for the type indication **'string'**, **'boolean'**, **'numeric'**, **'function'**, or **'table'**.
  - Every comment is a sentence, so don't forget the upper case on the first letter of the first word, and don't forget the dot at the end.
  - If the variable is local to the file, an underscore will be added in as prefix also.
 
