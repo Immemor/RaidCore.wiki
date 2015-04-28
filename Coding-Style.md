@@ -30,7 +30,8 @@ function MyClass:IsEnable(myGreatArray, enable)
     if enable then
         for _, entry in next, myGreatArray do
             local sName = entry.name
-            if MY_CONSTANT == sName then
+            if not _bTrigged and MY_CONSTANT == sName then
+                -- Don't print a second time.
                 _bTrigged = true
                 Print("Hello World")
             end
