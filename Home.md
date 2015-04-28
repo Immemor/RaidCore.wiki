@@ -30,33 +30,3 @@ git rebase master YOUR_BRANCH # Follow git instructions
 git stash pop
 ```
 About git rebase : http://git-scm.com/docs/git-rebase
-
-# Coding style #
-
-An example is better than a long discour, so:
-
-```lua
---[[
--- Header of my lua file (example). 
---]]
-
--- MY is beautiful constant.
-local MY_CONSTANT = "Avatus"
-
-function MyClass:IsEnable(myGreatArray, enable)
-  if enable then
-    for _, entry in next, myGreatArray do
-      local sName = entry.name
-      if MY_CONSTANT == sName then
-        Print("Hello World")
-      end
-    end
-  end
-end
-```
-
-In this project:
- - Tabulation are used,
- - Avoid to jump 2 empty lines,
- - Function and class have their first letter of words in upper case,
- - Variables have the first word in lower case and all others words with the first letter in upper case.
