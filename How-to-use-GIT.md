@@ -1,7 +1,13 @@
 # Git #
 
-If you don't known GIT tool, and you have some time, you have the official documentation which is http://git-scm.com/doc
+If you don't known GIT tool, and you have some time, you have the official documentation which is http://git-
+scm.com/doc
 
+## Commit messsage ##
+
+About commit message, there is a tip to close issue with the commit message itself. This tip is explain in this link: https://help.github.com/articles/closing-issues-via-commit-messages/
+
+## Rebase command ##
 Or, if you have already worked with CVS or SVN, an important feature in git is the command **rebase**.
 With old tools, when 2 persons who work together need to merge their work. The **merge** could means some conflicts more or less difficult to resolve.
 
