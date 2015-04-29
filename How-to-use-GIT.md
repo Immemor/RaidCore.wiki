@@ -3,7 +3,7 @@
 If you don't known GIT tool, and you have some time, you have the official documentation which is http://git-
 scm.com/doc
 
-## Commit messsage ##
+## Commit message ##
 
 About commit message, there is a tip to close issue with the commit message itself. This tip is explain in this link: https://help.github.com/articles/closing-issues-via-commit-messages/
 
