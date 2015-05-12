@@ -26,9 +26,9 @@ As a global example is better than a long discour, so:
 ```lua
 local _bTrigged = false
 
-function MyClass:IsEnable(myGreatArray, enable)
-    if enable then
-        for _, entry in next, myGreatArray do
+function MyClass:IsEnable(tGreatArray, bEnable)
+    if bEnable then
+        for _, entry in next, tGreatArray do
             local sName = entry.name
             if not _bTrigged and MY_CONSTANT == sName then
                 -- Don't print a second time.
